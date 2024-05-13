@@ -8,7 +8,7 @@ To render text using a font, use `render_text(font_id, text_string, x, y, r, g, 
 
 
 #  Hello World `pre_init.lua`
-```
+```lua
 -- the screen always starts as 500x500px, however it is possible for the user to resize before the engine initializes fully.
 screen_width, screen_height = get_screen_dimensions()
 
