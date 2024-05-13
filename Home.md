@@ -11,9 +11,11 @@ See _Hello World_ and further wiki pages for tutorials.
 
 ## Compiling from source
 
-You must have the SDL2 and LUA 5.3 header files and library files to compile VoidGEN. The header files for each should be placed within their relevant folders in `includes/`, and the libraries must be placed within `libs/.` It is recommend to compile the libraries from source using the same toolchain you are building VoidGEN with.
+You must have the SDL2 and LUA 5.3 header files and library files to compile VoidGEN. The header files for each should be placed within their relevant folders in `./includes/`, and the libraries must be placed within `./libs/.` It is recommend to compile the libraries from source using the same toolchain you are building VoidGEN with. The SDL2 `.dll` files must be placed in `./runtimes/`.
 
 VoidGEN targets `x86_64-w64-mingw32-g++` by default. VoidGEN has been built for Win64 and Emscripten.
+
+Building via `make all` creates a `win64/` directory to build the executable in and copies the directories `./assets/` and `./core/` to the `win64/` directory. It also copies `./pre_init.lua` and the `./runtimes/` directory to the root of `win64/.`
 
 ## The `pre_init.lua` file.
 
