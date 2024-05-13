@@ -1,6 +1,4 @@
-# Getting Started
-
-## Loading Resources
+# Loading Resources
 
 Resources such as fonts and images are preloaded and accessed using an ID.
 
@@ -9,7 +7,7 @@ To load fonts, use `load_font(font_id, font_file_path, font_size_in_pixels)`
 To render text using a font, use `render_text(font_id, text_string, x, y, r, g, b, **centered**)` where centered determines if the text should be centered around x,y or if it should be drawn with it's top left corner at x,y.
 
 
-##  Hello World `pre_init.lua`
+#  Hello World `pre_init.lua`
 ```
 -- the screen always starts as 500x500px, however it is possible for the user to resize before the engine initializes fully.
 screen_width, screen_height = get_screen_dimensions()
