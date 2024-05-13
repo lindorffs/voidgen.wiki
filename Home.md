@@ -5,7 +5,7 @@ VoidGEN is a light weight 2D game engine written in C++ with SDL2 which uses LUA
 
 # Getting Started
 
-VoidGEN can be compiled from source, or obtained from the releases page. The included `pre_init.lua` file defines an update() and a render() function. These functions do nothing and will be called by the engine ~30 times per second and ~60 times per second. Modify the `pre_init.lua` file or create a more advanced one, and you're started.
+VoidGEN can be compiled from source, or obtained from the [releases](https://github.com/lindorffs/voidgen-2.0/releases) page. The included `pre_init.lua` file defines an update() and a render() function. These functions do nothing and will be called by the engine ~30 times per second and ~60 times per second. Modify the `pre_init.lua` file or create a more advanced one, and you're started.
 
 See _Hello World_ and further wiki pages for tutorials.
 
