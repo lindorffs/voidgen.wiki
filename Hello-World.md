@@ -11,14 +11,12 @@ To render text using a font, use
 ```lua
 render_text(font_id, text_string, x, y, r, g, b, centered)
 ```
-where **centered **determines if the text should be centered around x,y or if it should be drawn with it's top left corner at x,y.
-
+where _centered_ determines if the text should be centered around x,y or if it should be drawn with it's top left corner at x,y.
 
 #  Hello World `pre_init.lua`
 ```lua
 -- the screen always starts as 500x500px, however it is possible for the user to resize before the engine initializes fully.
 screen_width, screen_height = get_screen_dimensions()
-
 
 -- load C:/Windows/Fonts/segoeui.ttf as a 32pixel font named "ui_font."
 load_font("ui_font", "C:/Windows/Fonts/segoeui.ttf", 32)
