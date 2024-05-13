@@ -11,7 +11,7 @@ See _Hello World_ and further wiki pages for tutorials.
 
 ## Compiling from source
 
-You must have the SDL2 and LUA 5.3 header files and library files to compile VoidGEN. The header files for each should be placed within their relevant folders in `./includes/`, and the libraries must be placed within `./libs/.` It is recommend to compile the libraries from source using the same toolchain you are building VoidGEN with. The SDL2 `.dll` files must be placed in `./runtimes/`.
+You must have the SDL2 and LUA 5.3 header files and library files to compile VoidGEN. The required SDL libraries are: `SDL_image`, `SDL_mixer`, and `SDL_ttf`, along with the main SDL libraries. The header files for each should be placed within their relevant folders in `./includes/`, and the libraries must be placed within `./libs/.` It is recommend to compile the libraries from source using the same toolchain you are building VoidGEN with. The SDL2 `.dll` files for the main SDL library, the TTF library, the Image library and the Mixer library must be placed in `./runtimes/`.
 
 VoidGEN targets `x86_64-w64-mingw32-g++` by default. VoidGEN has been built for Win64 and Emscripten.
 
