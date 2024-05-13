@@ -2,9 +2,16 @@
 
 Resources such as fonts and images are preloaded and accessed using an ID.
 
-To load fonts, use `load_font(font_id, font_file_path, font_size_in_pixels)`
+To load fonts, use
+```lua
+load_font(font_id, font_file_path, font_size_in_pixels)
+```
 
-To render text using a font, use `render_text(font_id, text_string, x, y, r, g, b, **centered**)` where centered determines if the text should be centered around x,y or if it should be drawn with it's top left corner at x,y.
+To render text using a font, use
+```lua
+render_text(font_id, text_string, x, y, r, g, b, centered)
+```
+where **centered **determines if the text should be centered around x,y or if it should be drawn with it's top left corner at x,y.
 
 
 #  Hello World `pre_init.lua`
