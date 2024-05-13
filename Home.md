@@ -9,6 +9,12 @@ VoidGEN can be compiled from source, or obtained from the [releases](https://git
 
 See _Hello World_ and further wiki pages for tutorials.
 
+## Compiling from source
+
+You must have the SDL2 and LUA 5.3 header files and library files to compile VoidGEN. The header files for each should be placed within their relevant folders in `includes/`, and the libraries must be placed within `libs/.` It is recommend to compile the libraries from source using the same toolchain you are building VoidGEN with.
+
+VoidGEN targets `x86_64-w64-mingw32-g++` by default. VoidGEN has been built for Win64 and Emscripten.
+
 ## The `pre_init.lua` file.
 
 This file is called by the engine once LUA is initialized. This file can either contain the entire games resource loading and game logic within itself, or it can use LUAs require function to load other files with the game logic. It is highly advised to use this file for the latter purpose. This file is intended mainly for handling initial resource loading.
