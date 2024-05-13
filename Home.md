@@ -11,7 +11,7 @@ See _Hello World_ and further wiki pages for tutorials.
 
 ## The `pre_init.lua` file.
 
-This file is called by the engine once LUA is initialized. This file can either contain the entire games resource loading and game logic within itself, or it can use LUAs require function to load other files with the game logic. It is highly advised to use this file for the latter purpose. This file is intended mainly for handling initial resource loading. This file can also do literally nothing, if that so pleases you.
+This file is called by the engine once LUA is initialized. This file can either contain the entire games resource loading and game logic within itself, or it can use LUAs require function to load other files with the game logic. It is highly advised to use this file for the latter purpose. This file is intended mainly for handling initial resource loading.
 
 As the structure of the file depends on the developers use of it, at a bare minimum, once the file has executed, an update() and render() function must be defined. If the engine can not call either of these functions it will fail.
 
