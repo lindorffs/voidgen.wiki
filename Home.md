@@ -33,6 +33,6 @@ VoidGEN supports three types of primitives: A filled rectangle, and a border rec
 
 Rendering textures, fonts, and primitives either renders the primitive with the top left corner at x,y or with the center at x,y. This can be determined using the `centered` parameter within render calls.
 
-VoidGEN provides access to the mouse and keyboard by allowing the developer to check if a key or mouse button was pressed, released, or held down during the current update tick. These can be checked using `get_key_pressed()`, `get_key_released()`, `get_key_down()`, `get_mouse_pressed()`, `get_mouse_released()`, and `get_mouse_down()`*.
+VoidGEN provides access to the mouse and keyboard by allowing the developer to check if a key or mouse button was pressed, released, or held down during the current update tick. These can be checked using `get_key_pressed()`, `get_key_released()`, `get_key_down()`, `get_mouse_pressed()`, and `get_mouse_released()`. To retrieve the current mouse coordinates, use `get_mouse_position()`.
 
 VoidGEN updates at a fixed 30 ticks per second, and renders at a fixed 60 frames per second. The current time since the start of the engine in milliseconds is available via the `get_ticks()` function.
