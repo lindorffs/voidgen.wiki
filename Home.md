@@ -23,3 +23,8 @@ This file is called by the engine once LUA is initialized. This file can either 
 
 As the structure of the file depends on the developers use of it, at a bare minimum, once the file has executed, an update() and render() function must be defined. If the engine can not call either of these functions it will fail.
 
+## Basics
+
+VoidGEN creates a 500 by 500 pixel window. Window coordinates begin at the top left, with 0,0 being the top left corner. Rendering textures, fonts, and primitives either renders the primitive with the top left corner at x,y or with the center at x,y. VoidGEN provides access to the mouse and keyboard by allowing the developer to check if a key or mouse button was pressed, released, or held down during the current update tick. These can be checked using `get_key_pressed()`, `get_key_released()`, `get_key_down()`, `get_mouse_pressed()`, `get_mouse_released()`, and `get_mouse_down()`*.
+
+VoidGEN updates at a fixed 30 ticks per second, and renders at a fixed 60 frames per second. The current time since the start of the engine in milliseconds is available via the `get_ticks()` function.
