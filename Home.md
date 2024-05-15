@@ -27,7 +27,7 @@ As the structure of the file depends on the developers use of it, at a bare mini
 
 VoidGEN creates a 500 by 500 pixel window. The window can be resized using `set_screen_dimensions()` and the current dimensions can be checked using `get_screen_dimensions()`. Window coordinates begin at the top left, with 0,0 being the top left corner.
 
-Loading resources such as fonts and textures can be done using the `load_font()` and `load_texture()` functions. To create a subtexture from a texture, use the `create_subtexture()` function.
+Loading resources such as fonts and textures can be done using the `load_font()` and `load_texture()` functions. Once loaded, resources are accessed using a string ID provided when loaded. To create a subtexture from a texture, use the `create_subtexture()` function.
 
 VoidGEN supports three types of primitives: A filled rectangle, and a border rectangle, and a line. These can be rendered using `render_rectangle()`, `render_border()`, and `render_line()`.
 
