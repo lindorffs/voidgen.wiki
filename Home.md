@@ -25,6 +25,10 @@ As the structure of the file depends on the developers use of it, at a bare mini
 
 ## Basics
 
-VoidGEN creates a 500 by 500 pixel window. Window coordinates begin at the top left, with 0,0 being the top left corner. Rendering textures, fonts, and primitives either renders the primitive with the top left corner at x,y or with the center at x,y. VoidGEN provides access to the mouse and keyboard by allowing the developer to check if a key or mouse button was pressed, released, or held down during the current update tick. These can be checked using `get_key_pressed()`, `get_key_released()`, `get_key_down()`, `get_mouse_pressed()`, `get_mouse_released()`, and `get_mouse_down()`*.
+VoidGEN creates a 500 by 500 pixel window. The window can be resized using `set_screen_dimensions()` and the current dimensions can be checked using `get_screen_dimensions()`. Window coordinates begin at the top left, with 0,0 being the top left corner.
+
+Rendering textures, fonts, and primitives either renders the primitive with the top left corner at x,y or with the center at x,y. This can be determined using the `centered` parameter within render calls.
+
+VoidGEN provides access to the mouse and keyboard by allowing the developer to check if a key or mouse button was pressed, released, or held down during the current update tick. These can be checked using `get_key_pressed()`, `get_key_released()`, `get_key_down()`, `get_mouse_pressed()`, `get_mouse_released()`, and `get_mouse_down()`*.
 
 VoidGEN updates at a fixed 30 ticks per second, and renders at a fixed 60 frames per second. The current time since the start of the engine in milliseconds is available via the `get_ticks()` function.
