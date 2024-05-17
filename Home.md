@@ -25,7 +25,7 @@ As the structure of the file depends on the developers use of it, at a bare mini
 
 ## Basics
 
-VoidGEN creates a 500 by 500 pixel window. The window can be resized using `set_screen_dimensions()` and the current dimensions can be checked using `get_screen_dimensions()`. Window coordinates begin at the top left, with 0,0 being the top left corner.
+VoidGEN creates a 500 by 500 pixel _resizeable_ window. The window can be resized using `set_screen_dimensions()` and the current dimensions can be checked using `get_screen_dimensions()`. Window coordinates begin at the top left, with 0,0 being the top left corner.
 
 Loading resources such as fonts and textures can be done using the `load_font()` and `load_texture()` functions. Once loaded, resources are accessed using a string ID provided when loaded. To create a subtexture from a texture, use the `create_subtexture()` function.
 
