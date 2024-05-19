@@ -1,5 +1,7 @@
-# Loading Resources
+# Prerequisites
+If you are not on a Windows based system, change the file path for the font to a .ttf font.
 
+# Loading Resources
 Resources such as fonts and images are preloaded and accessed using an ID.
 
 To load fonts, use
