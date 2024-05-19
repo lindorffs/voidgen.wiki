@@ -17,15 +17,15 @@ where _centered_ determines if the text should be centered around x,y or if it s
 
 #  `pre_init.lua`
 ```lua
--- the screen always starts as 500x500px, however it is possible for the user to resize before the engine initializes fully.
+-- disable screen resizing and get the screen size
+disable_screen_resize()
 screen_width, screen_height = get_screen_dimensions()
 
 -- load C:/Windows/Fonts/segoeui.ttf as a 32pixel font named "ui_font."
 load_font("ui_font", "C:/Windows/Fonts/segoeui.ttf", 32)
 
 function update()
-    -- update the screen dimensions just in case they change
-    screen_width, screen_height = get_screen_dimensions()
+
 end
 
 function render()
