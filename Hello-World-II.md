@@ -5,7 +5,7 @@ Save the following image as _galaxy.png_ in the same directory as voidGEN.exe
 
 **OR**
 
-use another image and change _galaxy.png_ in the code.
+Use another image and change _galaxy.png_ in the code.
 
 
 # Loading Resources
