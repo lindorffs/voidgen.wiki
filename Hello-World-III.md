@@ -17,7 +17,6 @@ To render subtextures, use
 ```lua
 render_subtexture(subtexture_id, x, y, w, h, centered, rotation)
 ```
-where _centered_ determines if the text should be centered around x,y or if it should be drawn with it's top left corner at x,y.
 
 #  `pre_init.lua`
 ```lua
@@ -25,12 +24,32 @@ where _centered_ determines if the text should be centered around x,y or if it s
 disable_screen_resize()
 screen_width, screen_height = get_screen_dimensions()
 
+-- load the source image, a 128x32 png file, containing 4 32x32 frames.
+load_texture("source_image", "./subtexture_example.png")
+
+-- create 4 subtextures for the 4 frames
+create_subtexture("frame_1", "source_image", 0, 0, 32, 32)
+create_subtexture("frame_2", "source_image", 32, 0, 32, 32)
+create_subtexture("frame_3", "source_image", 64, 0, 32, 32)
+create_subtexture("frame_4", "source_image", 96, 0, 32, 32)
+
+
 function update()
 
 end
 
 function render()
+	-- render the frames out of order.
+    render_subtexture("frame_4", screen_width/2-48, screen_height/2-16, 32, 32, true, 0)
+    render_subtexture("frame_2", screen_width/2-16, screen_height/2-16, 32, 32, true, 0)
+    render_subtexture("frame_1", screen_width/2+16, screen_height/2-16, 32, 32, true, 0)
+    render_subtexture("frame_3", screen_width/2+48, screen_height/2-16, 32, 32, true, 0)
+	
+	-- render the frames in order.
+    render_subtexture("frame_1", screen_width/2-48, screen_height/2+16, 32, 32, true, 0)
+    render_subtexture("frame_2", screen_width/2-16, screen_height/2+16, 32, 32, true, 0)
+    render_subtexture("frame_3", screen_width/2+16, screen_height/2+16, 32, 32, true, 0)
+    render_subtexture("frame_4", screen_width/2+48, screen_height/2+16, 32, 32, true, 0)
 end
-```
 
 # Expected Results
