@@ -1,33 +1,33 @@
 # Loading Resources
 
-Resources such as fonts and images are preloaded and accessed using an ID.
-
-To load fonts, use
+To load images as textures, use
 ```lua
-load_font(font_id, font_file_path, font_size_in_pixels)
+load_texture(texture_id, file_path)
 ```
+The source image must be a .png formatted image.
 
-To render text using a font, use
+To render textures, use
 ```lua
-render_text(font_id, text_string, x, y, r, g, b, centered)
+render_texture(texture_id, x, y, w, h, centered, rotation)
 ```
-where _centered_ determines if the text should be centered around x,y or if it should be drawn with it's top left corner at x,y.
+The w and h parameters are used to define the size of the textures draw area. The rotation parameter is a number, in degrees, which rotates the textures draw area.
 
 #  `pre_init.lua`
 ```lua
--- the screen always starts as 500x500px, however it is possible for the user to resize before the engine initializes fully.
+disable_screen_resize()
 screen_width, screen_height = get_screen_dimensions()
 
--- load C:/Windows/Fonts/segoeui.ttf as a 32pixel font named "ui_font."
-load_font("ui_font", "C:/Windows/Fonts/segoeui.ttf", 32)
+-- load ./galaxy.png as a texture with the ID galaxy.
+load_texture("galaxy", "./galaxy.png")
+
+local rotation = 0
 
 function update()
-    -- update the screen dimensions just in case they change
-    screen_width, screen_height = get_screen_dimensions()
+    rotation = rotation + 1
 end
 
 function render()
-    -- render the string 'Hello World!' using the 'ui_font' font in white at the center of the screen.
-    render_text("ui_font", "Hello World!", screen_width/2, screen_height/2, 255,255,255,true)
+    -- Render the texture "galaxy" at the center of the screen, with a draw width of 1/2 the screen_width and a height of 1/2 the screen_height.
+    render_texture("galaxy", screen_width/2, screen_height/2, screen_width/2,screen_height/2,true,0)
 end
 ```
