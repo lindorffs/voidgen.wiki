@@ -8,14 +8,14 @@ _note: do no redistribute._
 # Loading Resources
 Resources such as fonts and images are preloaded and accessed using an ID.
 
-To load fonts, use
+To create subtextures, you must first load the source image as a texture. Then, use
 ```lua
-load_font(font_id, font_file_path, font_size_in_pixels)
+create_subtexture(subtexture_id, source_texture, source_x, source_y, source_w, source_h)
 ```
 
-To render text using a font, use
+To render subtextures, use
 ```lua
-render_text(font_id, text_string, x, y, r, g, b, centered)
+render_subtexture(subtexture_id, x, y, w, h, centered, rotation)
 ```
 where _centered_ determines if the text should be centered around x,y or if it should be drawn with it's top left corner at x,y.
 
