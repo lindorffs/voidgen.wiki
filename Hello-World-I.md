@@ -33,3 +33,6 @@ function render()
     render_text("ui_font", "Hello World!", screen_width/2, screen_height/2, 255,255,255,true)
 end
 ```
+
+# Expected Results
+![image](https://github.com/lindorffs/voidgen/assets/37172070/b7e0cf28-7107-4399-886d-4adb3add3d86)
