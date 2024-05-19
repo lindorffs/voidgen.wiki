@@ -14,20 +14,25 @@ The w and h parameters are used to define the size of the textures draw area. Th
 
 #  `pre_init.lua`
 ```lua
+-- disable screen resizing and get the screen size
 disable_screen_resize()
 screen_width, screen_height = get_screen_dimensions()
 
 -- load ./galaxy.png as a texture with the ID galaxy.
 load_texture("galaxy", "./galaxy.png")
 
+-- used in the render_texture call
 local rotation = 0
-
 function update()
-    rotation = rotation + 1
+	-- rotate 0.1 degrees per tick (30 ticks per second * 0.1 degrees per tick == 3 degrees per second)
+    rotation = rotation + 0.1
 end
 
 function render()
     -- Render the texture "galaxy" at the center of the screen, with a draw width of 1/2 the screen_width and a height of 1/2 the screen_height.
-    render_texture("galaxy", screen_width/2, screen_height/2, screen_width/2,screen_height/2,true,0)
+    render_texture("galaxy", screen_width/2, screen_height/2, screen_width/2,screen_height/2,true,rotation)
 end
 ```
+
+# Expected Results
+![image](https://github.com/lindorffs/voidgen/assets/37172070/01619cb6-895c-4810-955b-34d188b5f289)
