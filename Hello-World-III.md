@@ -51,5 +51,8 @@ function render()
     render_subtexture("frame_3", screen_width/2+16, screen_height/2+16, 32, 32, true, 0)
     render_subtexture("frame_4", screen_width/2+48, screen_height/2+16, 32, 32, true, 0)
 end
+```
 
 # Expected Results
+![image](https://github.com/lindorffs/voidgen/assets/37172070/44728db9-2896-4a64-9e0d-ed79f076818f)
+
